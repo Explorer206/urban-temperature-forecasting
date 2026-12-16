@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Bamberg_Stations_August_2025.csv
+data/private/
+results/run/
