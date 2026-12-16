@@ -154,4 +154,4 @@ Tests cover malformed data, duplicate keys, missing timestamps, gap policies, st
 
 ## Credits
 
-Original university project: Svetlana Sobolevskaia and He Zhizhou (University of Bamberg). This portfolio extension adds the synthetic dataset, quality pipeline, statistical diagnostics, forecasting comparisons and reproducibility tooling with AI coding assistance. Original collaborators are credited; no original university dataset or Git history is distributed here.
+Original university project: Svetlana Sobolevskaia (University of Bamberg). This portfolio extension adds the synthetic dataset, quality pipeline, statistical diagnostics, forecasting comparisons and reproducibility tooling with AI coding assistance. Original collaborators are credited; no original university dataset or Git history is distributed here.
